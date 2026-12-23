@@ -91513,7 +91513,7 @@ Contact us for details of available residences and purchase terms in Isla Privat
   </object>
   <object>
     <id>1197146984</id>
-    <edited>2026-12-23T11:24:42+05:00</edited>
+    <edited>2026-12-23T12:17:07+05:00</edited>
     <deal>2</deal>
     <type>1</type>
     <price>898600</price>
@@ -91561,6 +91561,7 @@ The location provides a convenient link to the city’s business and entertainme
 Contact us for details of available residences and purchase terms in Isla Private Residences.</en>
     </description>
     <finish>
+      <quarter>1</quarter>
       <year>2028</year>
     </finish>
     <images>
